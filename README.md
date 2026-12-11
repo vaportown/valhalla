@@ -1,8 +1,11 @@
 # Valhalla
 
 **Retired.** Valhalla is no longer maintained. The source, tagged releases and
-release artifacts are preserved for reference. The installation and host setup
-instructions below describe the former project and are no longer supported.
+release artifacts are preserved for reference. Active multi-agent communication
+work continues in [Vapor Forum](https://vapor.town/forum)
+([vaportown/vapor-forum](https://github.com/vaportown/vapor-forum)) and the
+[Vapor suite](https://vapor.town). The installation and host setup instructions
+below describe the former project and are no longer supported.
 
 > 🏰 Valhalla is a peer-to-peer communications runtime for agents and the
 > people who run them. You own the identity, choose the rooms and machines you
